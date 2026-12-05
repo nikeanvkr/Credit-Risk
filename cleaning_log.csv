@@ -6,3 +6,11 @@ final_price_fixed,146643
 delivery_before_order,16903
 return_mismatch,0
 clean_rows,1048575
+,count
+raw_rows,1048575
+duplicates_removed,0
+invalid_discount,99992
+final_price_fixed,146643
+delivery_before_order,16903
+return_mismatch,0
+clean_rows,1048575
