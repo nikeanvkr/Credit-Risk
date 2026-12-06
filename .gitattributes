@@ -1,2 +1,2 @@
-ecommerce-transactions-raw.csv filter=lfs diff=lfs merge=lfs -text
-ecommerce-transactions-cleaned.csv filter=lfs diff=lfs merge=lfs -text
+data/ecommerce-transactions-raw.csv filter=lfs diff=lfs merge=lfs -text
+data/ecommerce-transactions-cleaned.csv filter=lfs diff=lfs merge=lfs -text
