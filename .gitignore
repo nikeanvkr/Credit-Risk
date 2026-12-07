@@ -11,8 +11,7 @@ venv/
 .venv/
 env/
 
-# Large CSV datasets (for later Git LFS upload)
-*.csv
+
 
 # Excel files
 *.xlsx
